@@ -472,7 +472,7 @@ svg { fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: 
 }
 .photo-card:hover img { transform: scale(1.03); }
 .photo-card-seated img { object-position: 20% 15%; }
-.photo-card-stage-front img { object-position: 50% 55%; }
+.photo-card-stage-front img { object-position: 50% 44%; }
 .photo-card-stage-back img { object-position: 50% 45%; }
 .photo-card-steinway-hall img { object-position: 10% 25%; }
 .photo-card-il-matto img { object-position: 50% 35%; }
