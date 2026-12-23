@@ -24,20 +24,23 @@ const videos = [
   { id: 'tiktok-03', category: 'newyear', title: 'Песенка про зайцев', duration: '1:24', orientation: 'portrait', description: 'Юрий Никулин' },
   { id: 'tiktok-newyear-12', category: 'newyear', title: 'Гарри Поттер', duration: '0:18', orientation: 'portrait', description: 'Новогодняя программа' },
   { id: 'tiktok-newyear-13', category: 'newyear', title: 'А снег идёт', duration: '1:03', orientation: 'portrait', description: 'Новогодняя программа' },
-  { id: 'artist-14', category: 'artists', title: 'Пташечка', duration: '0:34', orientation: 'portrait', description: 'С артистом' },
-  { id: 'artist-15', category: 'artists', title: 'Не отрекаются любя', duration: '0:52', orientation: 'portrait', description: 'С артистом' },
+  { id: 'artist-19', category: 'artists', title: 'Снег (со сцены)', duration: '0:35', orientation: 'portrait', description: 'С артистом' },
+  { id: 'artist-15', category: 'artists', title: 'Не отрекаются любя', duration: '0:52', orientation: 'portrait', description: 'Экспромт без репетиций' },
+  { id: 'artist-18', category: 'artists', title: 'Дива', duration: '0:29', orientation: 'portrait', description: 'С артистом' },
   { id: 'artist-16', category: 'artists', title: 'Хобби', duration: '1:12', orientation: 'portrait', description: 'С артистом' },
   { id: 'artist-17', category: 'artists', title: 'Снег (из зала)', duration: '0:37', orientation: 'portrait', description: 'С артистом' },
-  { id: 'artist-18', category: 'artists', title: 'Дива', duration: '0:29', orientation: 'portrait', description: 'С артистом' },
-  { id: 'artist-19', category: 'artists', title: 'Снег (со сцены)', duration: '0:35', orientation: 'portrait', description: 'С артистом' }
+  { id: 'artist-14', category: 'artists', title: 'Пташечка', duration: '0:34', orientation: 'portrait', description: 'С артистом' },
+  { id: 'band-lucky-people', category: 'bands', title: 'Lucky People', duration: '0:15', orientation: 'portrait', description: 'Кавер-группа' },
+  { id: 'band-mne-mona', category: 'bands', title: 'Мнемона', duration: '1:30', orientation: 'landscape', description: 'Промо кавер-группы' }
 ];
 
 const categoryNames = {
   promo: 'Промо',
   events: 'Караоке',
-  tiktok: 'Каверы',
+  tiktok: 'Из соцсетей',
   newyear: 'Новогоднее',
-  artists: 'С артистами'
+  artists: 'С артистами',
+  bands: 'Кавер-группы'
 };
 
 const photos = [
@@ -99,7 +102,7 @@ function renderVideos() {
   const isCover = currentCategory === 'tiktok' || currentCategory === 'newyear';
   const layoutClass = currentCategory === 'promo'
     ? ' landscape-layout'
-    : currentCategory === 'events'
+    : currentCategory === 'events' || currentCategory === 'bands'
       ? ' events-layout'
       : currentCategory === 'tiktok'
         ? ' cover-layout'
