@@ -9,24 +9,29 @@ const videos = [
   { id: 'event-12', category: 'events', title: 'Ром', duration: '0:16', orientation: 'portrait', description: 'Караоке (гр. КиШ)' },
   { id: 'event-13', category: 'events', title: 'Ром', duration: '0:36', orientation: 'portrait', description: 'Караоке (гр. КиШ)' },
   { id: 'tiktok-02', category: 'tiktok', title: 'Знаешь ли ты', duration: '1:16', orientation: 'portrait', description: 'МакSим' },
-  { id: 'tiktok-03', category: 'tiktok', title: 'Песенка про зайцев', duration: '1:24', orientation: 'portrait', description: 'Юрий Никулин' },
   { id: 'tiktok-05', category: 'tiktok', title: 'Тополиный пух', duration: '1:13', orientation: 'portrait', description: 'Иванушки International' },
   { id: 'tiktok-07', category: 'tiktok', title: 'От винта', duration: '0:38', orientation: 'portrait', description: 'Смешарики' },
-  { id: 'tiktok-newyear-09', category: 'tiktok', title: 'Три белых коня', duration: '1:02', orientation: 'portrait', description: 'Новогодняя программа' },
-  { id: 'tiktok-newyear-10', category: 'tiktok', title: 'Разговор со счастьем', duration: '1:04', orientation: 'portrait', description: 'Новогодняя программа' },
   { id: 'tiktok-04', category: 'tiktok', title: 'Самолёты', duration: '1:12', orientation: 'portrait', description: 'Женя Трофимов' },
   { id: 'tiktok-01', category: 'tiktok', title: 'Ветер с моря дул + Батарейка', duration: '1:06', orientation: 'portrait', description: 'Натали и Жуки' },
   { id: 'tiktok-06', category: 'tiktok', title: 'Я свободен', duration: '1:26', orientation: 'portrait', description: 'Кипелов' },
-  { id: 'artist-14', category: 'artists', title: 'Пташечка', duration: '0:34', orientation: 'portrait', description: 'Работа с артистом' },
-  { id: 'artist-15', category: 'artists', title: 'Не отрекаются любя', duration: '0:52', orientation: 'portrait', description: 'Работа с артистом' },
-  { id: 'artist-16', category: 'artists', title: 'Хобби', duration: '1:12', orientation: 'portrait', description: 'Работа с артистом' },
-  { id: 'artist-17', category: 'artists', title: 'Снег', duration: '0:37', orientation: 'portrait', description: 'Работа с артистом' }
+  { id: 'tiktok-newyear-09', category: 'newyear', title: 'Три белых коня', duration: '1:02', orientation: 'portrait', description: 'Новогодняя программа' },
+  { id: 'tiktok-newyear-10', category: 'newyear', title: 'Разговор со счастьем', duration: '1:04', orientation: 'portrait', description: 'Новогодняя программа' },
+  { id: 'tiktok-newyear-11', category: 'newyear', title: 'Опять метель', duration: '1:12', orientation: 'portrait', description: 'Новогодняя программа' },
+  { id: 'tiktok-03', category: 'newyear', title: 'Песенка про зайцев', duration: '1:24', orientation: 'portrait', description: 'Юрий Никулин' },
+  { id: 'tiktok-newyear-12', category: 'newyear', title: 'Гарри Поттер', duration: '0:18', orientation: 'portrait', description: 'Новогодняя программа' },
+  { id: 'artist-14', category: 'artists', title: 'Пташечка', duration: '0:34', orientation: 'portrait', description: 'С артистом' },
+  { id: 'artist-15', category: 'artists', title: 'Не отрекаются любя', duration: '0:52', orientation: 'portrait', description: 'С артистом' },
+  { id: 'artist-16', category: 'artists', title: 'Хобби', duration: '1:12', orientation: 'portrait', description: 'С артистом' },
+  { id: 'artist-17', category: 'artists', title: 'Снег (из зала)', duration: '0:37', orientation: 'portrait', description: 'С артистом' },
+  { id: 'artist-18', category: 'artists', title: 'Дива', duration: '0:29', orientation: 'portrait', description: 'С артистом' },
+  { id: 'artist-19', category: 'artists', title: 'Снег (со сцены)', duration: '0:35', orientation: 'portrait', description: 'С артистом' }
 ];
 
 const categoryNames = {
   promo: 'Промо',
-  events: 'События и караоке',
-  tiktok: 'TikTok',
+  events: 'Караоке',
+  tiktok: 'Каверы',
+  newyear: 'Новогоднее',
   artists: 'С артистами'
 };
 
@@ -39,7 +44,9 @@ const photos = [
   { src: 'assets/images/full/stage-back.jpg', alt: 'Вид на Никиту за клавишными со стороны сцены', caption: 'На сцене' },
   { src: 'assets/images/full/steinway-portrait.png', alt: 'Портрет Никиты за чёрным роялем', caption: 'Москва - Малый зал МГК' },
   { src: 'assets/images/full/festival-close.jpg', alt: 'Никита за клавишными Nord на фестивальном концерте', caption: 'Сочи - КЗ "Фестивальный"' },
-  { src: 'assets/images/full/steinway-hall.jpg', alt: 'Никита за роялем Steinway в концертном зале', caption: 'Москва - Рахманиновский зал МГК' }
+  { src: 'assets/images/full/steinway-hall.jpg', alt: 'Никита за роялем Steinway в концертном зале', caption: 'Москва - Рахманиновский зал МГК' },
+  { src: 'assets/images/full/il-matto-piano.jpg', alt: 'Никита за чёрным роялем Il Matto на выступлении перед гостями', caption: 'Москва · Il Matto' },
+  { src: 'assets/images/full/salon-piano.jpg', alt: 'Никита в чёрном костюме за роялем в камерном зале', caption: 'Вечер за роялем' }
 ];
 
 const header = document.querySelector('[data-header]');

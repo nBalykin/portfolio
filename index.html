@@ -87,9 +87,10 @@
 
         <div class="video-tabs reveal" role="tablist" aria-label="Категории видео">
           <button type="button" role="tab" aria-selected="true" data-category="promo">Промо <span>03</span></button>
-          <button type="button" role="tab" aria-selected="false" data-category="events" tabindex="-1">События и караоке <span>04</span></button>
-          <button type="button" role="tab" aria-selected="false" data-category="tiktok" tabindex="-1">TikTok <span>09</span></button>
-          <button type="button" role="tab" aria-selected="false" data-category="artists" tabindex="-1">Концертная работа <span>04</span></button>
+          <button type="button" role="tab" aria-selected="false" data-category="events" tabindex="-1">Караоке <span>04</span></button>
+          <button type="button" role="tab" aria-selected="false" data-category="tiktok" tabindex="-1">Каверы <span>06</span></button>
+          <button type="button" role="tab" aria-selected="false" data-category="newyear" tabindex="-1">Новогоднее <span>05</span></button>
+          <button type="button" role="tab" aria-selected="false" data-category="artists" tabindex="-1">Концертная работа <span>06</span></button>
         </div>
 
         <div class="video-grid" id="video-grid" role="tabpanel" aria-live="polite" aria-label="Промо"></div>
@@ -105,11 +106,11 @@
         </header>
 
         <div class="photo-bento reveal">
-          <button class="photo-card bento-tall" type="button" data-photo="0" aria-label="Открыть фото: На винной дегустации">
+          <button class="photo-card bento-tall photo-card-seated" type="button" data-photo="0" aria-label="Открыть фото: На винной дегустации">
             <img src="assets/images/portrait-seated-800.webp" alt="Никита сидит за фортепиано" width="534" height="800" loading="lazy" decoding="async">
             <span class="photo-caption-hover">На винной дегустации</span>
           </button>
-          <button class="photo-card bento-wide" type="button" data-photo="1" aria-label="Открыть фото: Москва - МДМ">
+          <button class="photo-card bento-wide photo-card-stage-front" type="button" data-photo="1" aria-label="Открыть фото: Москва - МДМ">
             <img src="assets/images/stage-front-800.webp" alt="Никита на сцене за красным синтезатором" width="800" height="534" loading="lazy" decoding="async">
             <span class="photo-caption-hover">Москва - МДМ</span>
           </button>
@@ -121,11 +122,11 @@
             <img src="assets/images/stage-keys-800.webp" alt="Никита играет на красных клавишных Nord" width="800" height="534" loading="lazy" decoding="async">
             <span class="photo-caption-hover">На сцене</span>
           </button>
-          <button class="photo-card" type="button" data-photo="3" aria-label="Открыть фото: Алтай - Концерт под открытым небом">
-            <img src="assets/images/stage-white-800.webp" alt="Никита за клавишными Nord Stage на сцене" width="800" height="752" loading="lazy" decoding="async">
-            <span class="photo-caption-hover">Алтай - Концерт под открытым небом</span>
+          <button class="photo-card bento-tall photo-card-il-matto" type="button" data-photo="9" aria-label="Открыть фото: Москва · Il Matto">
+            <img src="assets/images/il-matto-piano-800.webp" alt="Никита за чёрным роялем Il Matto на выступлении перед гостями" width="600" height="800" loading="lazy" decoding="async">
+            <span class="photo-caption-hover">Москва · Il Matto</span>
           </button>
-          <button class="photo-card bento-wide" type="button" data-photo="5" aria-label="Открыть фото: На сцене">
+          <button class="photo-card bento-wide photo-card-stage-back" type="button" data-photo="5" aria-label="Открыть фото: На сцене">
             <img src="assets/images/stage-back-800.webp" alt="Вид на Никиту за клавишными со стороны сцены" width="800" height="534" loading="lazy" decoding="async">
             <span class="photo-caption-hover">На сцене</span>
           </button>
@@ -133,11 +134,19 @@
             <img src="assets/images/steinway-portrait-800.webp" alt="Портрет Никиты за чёрным роялем" width="600" height="800" loading="lazy" decoding="async">
             <span class="photo-caption-hover">Москва - Малый зал МГК</span>
           </button>
+          <button class="photo-card photo-card-stage-white" type="button" data-photo="3" aria-label="Открыть фото: Алтай - Концерт под открытым небом">
+            <img src="assets/images/stage-white-800.webp" alt="Никита за клавишными Nord Stage на сцене" width="800" height="752" loading="lazy" decoding="async">
+            <span class="photo-caption-hover">Алтай - Концерт под открытым небом</span>
+          </button>
+          <button class="photo-card bento-tall photo-card-salon" type="button" data-photo="10" aria-label="Открыть фото: Вечер за роялем">
+            <img src="assets/images/salon-piano-800.webp" alt="Никита в чёрном костюме за роялем в камерном зале" width="600" height="800" loading="lazy" decoding="async">
+            <span class="photo-caption-hover">Вечер за роялем</span>
+          </button>
           <button class="photo-card bento-wide photo-card-festival" type="button" data-photo="7" aria-label="Открыть фото: Сочи - КЗ «Фестивальный»">
             <img src="assets/images/festival-close-800.webp" alt="Никита за клавишными Nord на фестивальном концерте" width="800" height="533" loading="lazy" decoding="async">
             <span class="photo-caption-hover">Сочи - КЗ "Фестивальный"</span>
           </button>
-          <button class="photo-card" type="button" data-photo="8" aria-label="Открыть фото: Москва - Рахманиновский зал МГК">
+          <button class="photo-card photo-card-steinway-hall" type="button" data-photo="8" aria-label="Открыть фото: Москва - Рахманиновский зал МГК">
             <img src="assets/images/steinway-hall-800.webp" alt="Никита за роялем Steinway в концертном зале" width="600" height="800" loading="lazy" decoding="async">
             <span class="photo-caption-hover">Москва - Рахманиновский зал МГК</span>
           </button>
