@@ -19,6 +19,7 @@ const videos = [
   { id: 'tiktok-newyear-11', category: 'newyear', title: 'Опять метель', duration: '1:12', orientation: 'portrait', description: 'Новогодняя программа' },
   { id: 'tiktok-03', category: 'newyear', title: 'Песенка про зайцев', duration: '1:24', orientation: 'portrait', description: 'Юрий Никулин' },
   { id: 'tiktok-newyear-12', category: 'newyear', title: 'Гарри Поттер', duration: '0:18', orientation: 'portrait', description: 'Новогодняя программа' },
+  { id: 'tiktok-newyear-13', category: 'newyear', title: 'А снег идёт', duration: '1:03', orientation: 'portrait', description: 'Новогодняя программа' },
   { id: 'artist-14', category: 'artists', title: 'Пташечка', duration: '0:34', orientation: 'portrait', description: 'С артистом' },
   { id: 'artist-15', category: 'artists', title: 'Не отрекаются любя', duration: '0:52', orientation: 'portrait', description: 'С артистом' },
   { id: 'artist-16', category: 'artists', title: 'Хобби', duration: '1:12', orientation: 'portrait', description: 'С артистом' },
