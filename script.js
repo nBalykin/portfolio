@@ -78,17 +78,57 @@ let lastPlayerTrigger = null;
 let lastPhotoTrigger = null;
 
 const playIcon = '<span class="play-badge" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="m6 4 9 6-9 6V4Z"/></svg></span>';
+const coverKeysSvg = `
+  <svg class="cover-keys-art" viewBox="0 0 160 110" aria-hidden="true" focusable="false">
+    <rect x="4" y="18" width="18" height="92" rx="2" fill="none" stroke="currentColor" stroke-width="1"/>
+    <rect x="26" y="18" width="18" height="92" rx="2" fill="none" stroke="currentColor" stroke-width="1"/>
+    <rect x="48" y="18" width="18" height="92" rx="2" fill="none" stroke="currentColor" stroke-width="1"/>
+    <rect x="70" y="18" width="18" height="92" rx="2" fill="none" stroke="currentColor" stroke-width="1"/>
+    <rect x="92" y="18" width="18" height="92" rx="2" fill="none" stroke="currentColor" stroke-width="1"/>
+    <rect x="114" y="18" width="18" height="92" rx="2" fill="none" stroke="currentColor" stroke-width="1"/>
+    <rect x="136" y="18" width="18" height="92" rx="2" fill="none" stroke="currentColor" stroke-width="1"/>
+    <rect x="18" y="18" width="12" height="52" rx="2" fill="currentColor" opacity="0.42"/>
+    <rect x="40" y="18" width="12" height="52" rx="2" fill="currentColor" opacity="0.42"/>
+    <rect x="84" y="18" width="12" height="52" rx="2" fill="currentColor" opacity="0.42"/>
+    <rect x="106" y="18" width="12" height="52" rx="2" fill="currentColor" opacity="0.42"/>
+    <rect x="128" y="18" width="12" height="52" rx="2" fill="currentColor" opacity="0.42"/>
+  </svg>
+`;
 
 function renderVideos() {
   currentVideos = videos.filter(video => video.category === currentCategory);
+  const isCover = currentCategory === 'tiktok' || currentCategory === 'newyear';
   const layoutClass = currentCategory === 'promo'
     ? ' landscape-layout'
     : currentCategory === 'events'
       ? ' events-layout'
-      : '';
+      : currentCategory === 'tiktok'
+        ? ' cover-layout'
+        : currentCategory === 'newyear'
+          ? ' cover-layout newyear-layout'
+          : '';
   videoGrid.className = `video-grid${layoutClass}`;
   videoGrid.setAttribute('aria-label', categoryNames[currentCategory]);
-  videoGrid.innerHTML = currentVideos.map(video => `
+  videoGrid.innerHTML = currentVideos.map((video, index) => isCover ? `
+    <button class="video-card cover-card" type="button" data-video-id="${video.id}" aria-label="Смотреть: ${video.title}">
+      <span class="cover-artwork">
+        ${coverKeysSvg}
+        <span class="cover-top">
+          <span class="cover-index">${currentCategory === 'newyear' ? '✦ ' : ''}${String(index + 1).padStart(2, '0')}</span>
+          <span class="cover-duration">${video.duration}</span>
+        </span>
+        <span class="cover-body">
+          <span class="cover-title">${video.title}</span>
+          <span class="cover-rule" aria-hidden="true"></span>
+          <span class="cover-artist">${video.description}</span>
+        </span>
+        <span class="cover-bottom">
+          <span class="cover-tag">${currentCategory === 'newyear' ? 'Новогоднее' : 'Фортепиано'}</span>
+          <span class="cover-play" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="m6 4 9 6-9 6V4Z"/></svg></span>
+        </span>
+      </span>
+    </button>
+  ` : `
     <button class="video-card ${video.orientation === 'landscape' ? 'landscape-card' : ''}" type="button" data-video-id="${video.id}" aria-label="Смотреть: ${video.title}">
       <span class="video-poster">
         <img src="assets/posters/${video.id}.webp" alt="" width="${video.orientation === 'landscape' ? 1280 : 720}" height="${video.orientation === 'landscape' ? 720 : 1280}" loading="lazy" decoding="async">
