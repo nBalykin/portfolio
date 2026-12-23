@@ -14,7 +14,6 @@ const videos = [
   { id: 'tiktok-04', category: 'tiktok', title: 'Самолёты', duration: '1:12', orientation: 'portrait', description: 'Женя Трофимов' },
   { id: 'tiktok-01', category: 'tiktok', title: 'Ветер с моря дул + Батарейка', duration: '1:06', orientation: 'portrait', description: 'Натали и Жуки' },
   { id: 'tiktok-06', category: 'tiktok', title: 'Я свободен', duration: '1:26', orientation: 'portrait', description: 'Кипелов' },
-  { id: 'tiktok-08', category: 'tiktok', title: 'Половина сердца', duration: '1:01', orientation: 'portrait', description: 'Леонид Агутин' },
   { id: 'tiktok-09', category: 'tiktok', title: 'Останусь', duration: '1:33', orientation: 'portrait', description: 'Город 312' },
   { id: 'tiktok-10', category: 'tiktok', title: 'Ночь', duration: '1:25', orientation: 'portrait', description: 'Андрей Губин' },
   { id: 'tiktok-11', category: 'tiktok', title: 'Погоня', duration: '0:37', orientation: 'portrait', description: 'Смешарики' },
