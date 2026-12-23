@@ -30,8 +30,8 @@ const videos = [
   { id: 'artist-16', category: 'artists', title: 'Хобби', duration: '1:12', orientation: 'portrait', description: 'С артистом' },
   { id: 'artist-17', category: 'artists', title: 'Снег (из зала)', duration: '0:37', orientation: 'portrait', description: 'С артистом' },
   { id: 'artist-14', category: 'artists', title: 'Пташечка', duration: '0:34', orientation: 'portrait', description: 'С артистом' },
-  { id: 'band-lucky-people', category: 'bands', title: 'Lucky People', duration: '0:15', orientation: 'portrait', description: 'Кавер-группа' },
-  { id: 'band-mne-mona', category: 'bands', title: 'Мнемона', duration: '1:30', orientation: 'landscape', description: 'Промо кавер-группы' }
+  { id: 'band-lucky-people', category: 'bands', title: 'Кавер-группа', duration: '0:15', orientation: 'portrait', description: '' },
+  { id: 'band-mne-mona', category: 'bands', title: 'Живое промо', duration: '1:30', orientation: 'landscape', description: '' }
 ];
 
 const categoryNames = {
@@ -139,7 +139,7 @@ function renderVideos() {
       </span>
       <span class="video-card-meta">
         <span class="video-card-title">${video.title}</span>
-        <span class="video-card-desc">${video.description}</span>
+        ${video.description ? `<span class="video-card-desc">${video.description}</span>` : ''}
       </span>
     </button>
   `).join('');
